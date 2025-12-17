@@ -1,5 +1,5 @@
+'use client'
 import React, { ComponentPropsWithoutRef, CSSProperties } from "react"
-
 import { cn } from "@/lib/utils"
 
 export interface ShimmerButtonProps extends ComponentPropsWithoutRef<"button"> {

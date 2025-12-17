@@ -14,7 +14,6 @@ export default function Homes() {
       <Course />
       <Projects />
       <Contact />
-
     </div>
   );
 }
